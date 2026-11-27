@@ -97,7 +97,7 @@ export const socials = [
     id: 'linkedin',
     label: 'LinkedIn',
     handle: 'Anubhav Verma',
-    url: 'https://www.linkedin.com/in/anbhav-verma-b80142289/',
+    url: 'https://www.linkedin.com/in/anubhav-verma-b80142289/',
   },
   {
     id: 'unstop',
