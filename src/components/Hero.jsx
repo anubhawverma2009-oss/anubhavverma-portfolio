@@ -25,18 +25,9 @@ export default function Hero() {
   const reduced = useReducedMotion()
   const lowPower = useLowPower()
   const isMobile = useMediaQuery('(max-width: 768px)')
-  const [webgl, setWebgl] = useState(false)
+  const [webgl, setWebgl] = useState(true)
 
-  useEffect(() => {
-    if (reduced || (lowPower && isMobile)) return
-    const check = () => setWebgl(hasWebGL())
-    if (window.requestIdleCallback) {
-      const job = window.requestIdleCallback(check, { timeout: 1200 })
-      return () => window.cancelIdleCallback(job)
-    }
-    const job = window.setTimeout(check, 150)
-    return () => window.clearTimeout(job)
-  }, [reduced, lowPower, isMobile])
+  useEffect(() => setWebgl(hasWebGL()), [])
 
   const sceneOn = webgl && !reduced && !(lowPower && isMobile)
 

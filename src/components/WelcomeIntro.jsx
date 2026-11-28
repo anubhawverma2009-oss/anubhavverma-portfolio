@@ -44,10 +44,9 @@ export default function WelcomeIntro() {
   return <dialog ref={dialog} className="welcome" aria-label={site.name} onCancel={e => { e.preventDefault(); finish() }}>
     <button className="welcome-skip" autoFocus onClick={finish}>Skip Intro</button>
     <div className="welcome-stage">
-      <img className="welcome-photo" src="/images/intro-portrait.jpg" fetchPriority="high" alt="" width="114" height="114" />
-      <small className="welcome-alias">aka {site.alias}</small>
+      <img className="welcome-photo" src={site.profileImage} alt="" width="114" height="114" />
       <Signature />
-      <div className="welcome-caption"><p>{site.tagline}</p></div>
+      <div className="welcome-caption"><p>{site.tagline}</p><small>aka {site.alias}</small></div>
       <button className="btn btn--ghost" onClick={finish}>Enter Portfolio</button>
     </div>
     <div className="welcome-progress" aria-hidden="true" />

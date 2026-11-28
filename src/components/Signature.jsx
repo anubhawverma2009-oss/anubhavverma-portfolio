@@ -8,7 +8,7 @@ const strokes = [
 ]
 
 export default function Signature() {
-  let start = 0.2
+  let start = 4
   return <svg className="welcome-signature" viewBox="0 0 406 103" role="img" aria-label="Anubhav Verma">
     <defs><linearGradient id="signature-ink" x2="0.4" y2="1"><stop stopColor="#a9bbdc"/><stop offset=".48" stopColor="white"/><stop offset="1" stopColor="#b6badc"/></linearGradient></defs>
     {strokes.map(([d, duration]) => {
