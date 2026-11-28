@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import { site } from '../data/portfolio'
-import { LogoMark } from './icons'
 import Signature from './Signature'
 import '../styles/welcome.css'
 
@@ -45,7 +44,6 @@ export default function WelcomeIntro() {
   return <dialog ref={dialog} className="welcome" aria-label={site.name} onCancel={e => { e.preventDefault(); finish() }}>
     <button className="welcome-skip" autoFocus onClick={finish}>Skip Intro</button>
     <div className="welcome-stage">
-      <LogoMark size={44} />
       <img className="welcome-photo" src={site.profileImage} alt="" width="114" height="114" />
       <Signature />
       <div className="welcome-caption"><p>{site.tagline}</p><small>aka {site.alias}</small></div>

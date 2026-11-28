@@ -13,7 +13,6 @@
   mask-image: radial-gradient(ellipse, black, transparent 75%); animation: dust 9s ease-out both;
 }
 .welcome-stage { position: relative; width: min(92%, 700px); padding: 64px 0; display: grid; justify-items: center; gap: clamp(8px,2vh,19px); text-align: center; }
-.welcome-stage .brand__mark { animation: appear 1.4s both; }
 .welcome-photo { object-fit: cover; border-radius: 50%; border: 1px solid #b2c5e4; box-shadow: 0 0 0 6px #99bafa0c, 0 0 60px #7a96db32; animation: appear 1.4s 2s both; }
 .welcome-signature { width: min(88%, 530px); overflow: visible; animation: silver-shine 1.6s 7s both; }
 .welcome-caption { animation: appear .75s 7s both; }
