@@ -15,7 +15,7 @@ export const certificates = {
     title: 'My Certifications on LinkedIn↗',
     subtitle: 'Explore my certificates, achievements and latest learning updates.',
     label: 'Click to Explore All My Certificates & Latest Updates on LinkedIn',
-    url: 'https://www.linkedin.com/in/anbhav-verma-b80142289/details/certifications/',
+    url: 'https://www.linkedin.com/in/anubhav-verma-b80142289/details/certifications/',
   },
   drive: {
     title: 'View All My Certificates on Google Drive ↗',
