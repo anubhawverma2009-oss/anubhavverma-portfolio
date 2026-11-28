@@ -13,9 +13,9 @@
   mask-image: radial-gradient(ellipse, black, transparent 75%); animation: dust 9s ease-out both;
 }
 .welcome-stage { position: relative; width: min(92%, 700px); padding: 64px 0; display: grid; justify-items: center; gap: clamp(8px,2vh,19px); text-align: center; }
-.welcome-photo { object-fit: cover; border-radius: 50%; border: 1px solid #b2c5e4; box-shadow: 0 0 0 6px #99bafa0c, 0 0 60px #7a96db32; animation: appear 1.4s 2s both; }
-.welcome-signature { width: min(88%, 530px); overflow: visible; animation: silver-shine 1.6s 7s both; }
-.welcome-caption { animation: appear .75s 7s both; }
+.welcome-photo { object-fit: cover; border-radius: 50%; border: 1px solid #b2c5e4; box-shadow: 0 0 0 6px #99bafa0c, 0 0 60px #7a96db32; position: relative; z-index: 1; }
+.welcome-signature { width: min(88%, 530px); overflow: visible; animation: silver-shine 1.6s 3.3s both; }
+.welcome-caption { animation: appear .7s .25s both; }
 .welcome-caption p { color: #dde4f0; text-wrap: balance; }
 .welcome-caption small { color: #a9b3c7; letter-spacing: .09em; }
 .welcome-skip { position: fixed; z-index: 1; right: max(20px, env(safe-area-inset-right)); top: max(18px, env(safe-area-inset-top)); padding: 10px 16px; color: #dae3f3; border: 1px solid #546078; background: #121724; border-radius: 24px; cursor: pointer; }
@@ -25,3 +25,12 @@
 @keyframes progress { from { transform: scaleX(0); } }
 @keyframes welcome-exit { from { opacity: 1; } to { opacity: 0; } }
 @keyframes silver-shine { 0%,100% { filter: drop-shadow(0 0 3px #8394e649); } 45% { filter: brightness(1.3) drop-shadow(0 0 7px #bbcaff); } }
+
+.welcome-alias { color: #bac8df; font: 500 .78rem/1.4 var(--font-mono); letter-spacing: .12em; }
+.welcome-stage::before, .welcome-stage::after {
+  content: ''; position: absolute; pointer-events: none; left: 50%; top: 121px;
+  width: min(64vw, 420px); aspect-ratio: 1; border: 1px solid #95b8eb38;
+  border-radius: 50%; transform: translate(-50%,-50%) rotate(-14deg) scaleY(.26);
+  box-shadow: inset 0 1px 1px #c9daff2b;
+}
+.welcome-stage::after { width: min(52vw,330px); transform: translate(-50%,-50%) rotate(21deg) scaleY(.3); border-color: #a99dd327; }
