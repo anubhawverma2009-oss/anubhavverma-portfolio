@@ -1731,3 +1731,22 @@ html.custom-cursor .cursor-ring {
   .scroll-progress, .page-bg, .page-grid, .page-noise, .marquee { display: none !important; }
   body { background: #fff; color: #111; }
 }
+
+/* Directional light repeats across the hero, section divisions and card edges. */
+.hero { background-image: radial-gradient(ellipse at 79% 43%, #587cb818, transparent 42%); }
+.display { letter-spacing: -.045em; text-wrap: balance; }
+.section-head { text-wrap: balance; }
+.section--alt { border-block-start: 1px solid #a7bdff12; }
+.card {
+  background: linear-gradient(145deg, #a8b8df0c, transparent 60%), var(--surface);
+  box-shadow: inset 0 1px 0 #deebff0b, 0 12px 32px #0002;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.btn--primary { box-shadow: inset 0 1px 0 #ffffff35, 0 6px 24px #384d9b32; }
+:focus-visible { outline: 2px solid #b2ccff; outline-offset: 4px; }
+@media (hover: hover) {
+  .card:hover { border-color: #9eb6ed54; box-shadow: inset 0 1px 0 #deebff20, 0 18px 42px #0004; }
+}
+@media (max-width: 768px) {
+  .section-head { margin-bottom: clamp(24px, 7vw, 44px); }
+}

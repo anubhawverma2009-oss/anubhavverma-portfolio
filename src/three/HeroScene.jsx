@@ -92,7 +92,7 @@ function Satellite({ radius, speed, offset, tilt, size, color }) {
       </mesh>
       {/* faint orbit path */}
       <mesh rotation={[Math.PI / 2, 0, 0]}>
-        <torusGeometry args={[radius, 0.006, 6, 120]} />
+        <torusGeometry args={[radius, 0.006, 4, 80]} />
         <meshBasicMaterial color={color} transparent opacity={0.22} />
       </mesh>
     </group>
@@ -144,7 +144,7 @@ export default function HeroScene({ visible = true, lowPower = false, isMobile =
     <div className="hero__canvas" aria-hidden="true">
       <Canvas
         frameloop={visible ? 'always' : 'never'}
-        dpr={[1, lowPower ? 1.25 : 1.75]}
+        dpr={[1, lowPower ? 1.15 : 1.5]}
         camera={{ position: [0, 0, 7.4], fov: 40 }}
         gl={{ antialias: !lowPower, alpha: true, powerPreference: 'high-performance' }}
       >

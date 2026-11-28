@@ -1,5 +1,7 @@
 import { useEffect } from 'react'
 import { installRouter, linkTo } from './router'
+import WelcomeIntro from './components/WelcomeIntro'
+import ErrorBoundary from './components/ErrorBoundary'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
@@ -54,6 +56,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <ErrorBoundary><WelcomeIntro /></ErrorBoundary>
     </>
   )
 }
