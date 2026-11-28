@@ -11,6 +11,7 @@ import Skills from './components/Skills'
 import Achievements from './components/Achievements'
 import Certificates from './components/Certificates'
 import Contact from './components/Contact'
+import PhotoGallery from './components/PhotoGallery'
 import Footer from './components/Footer'
 import Cursor from './components/Cursor'
 import ScrollProgress from './components/ScrollProgress'
@@ -53,6 +54,7 @@ export default function App() {
         <Achievements />
         <Certificates />
         <Contact />
+        <PhotoGallery />
       </main>
 
       <Footer />
